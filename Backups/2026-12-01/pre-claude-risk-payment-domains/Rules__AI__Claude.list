@@ -1,0 +1,7 @@
+# Quantumult X V2.5 staged rules — AI-Claude
+# Quantumult X native lowercase rule types, with explicit policy.
+host-suffix,claude.ai,AI-Claude
+host-suffix,claude.com,AI-Claude
+host-suffix,anthropic.com,AI-Claude
+host-suffix,anthropicusercontent.com,AI-Claude
+host-suffix,claudeusercontent.com,AI-Claude

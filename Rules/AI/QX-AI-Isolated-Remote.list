@@ -1,5 +1,5 @@
 # QX dedicated AI routing - remote maintenance resource
-# Snapshot of existing AI / Google / YouTube rules; no new routing rules.
+# Maintained AI / Google / YouTube rules; Claude app, payment and challenge domains stay on AI-Claude.
 # Retain the policy in each rule; do not set force-policy.
 # Local node credentials and MITM are not part of this resource.
 
@@ -15,6 +15,11 @@ host-suffix, claude.com, AI-Claude
 host-suffix, anthropic.com, AI-Claude
 host-suffix, anthropicusercontent.com, AI-Claude
 host-suffix, claudeusercontent.com, AI-Claude
+host-suffix, stripe.com, AI-Claude
+host-suffix, stripe.network, AI-Claude
+host-suffix, stripecdn.com, AI-Claude
+host-suffix, hcaptcha.com, AI-Claude
+host-suffix, challenges.cloudflare.com, AI-Claude
 host, geminiweb-pa.clients6.google.com, AI-Gemini
 host, gemini.google.com, AI-Gemini
 host, aistudio.google.com, AI-Gemini
